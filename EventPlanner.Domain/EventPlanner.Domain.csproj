@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Company>IG Solutions</Company>
+    <Authors>Ivan M. Garcia</Authors>
+    <Product>EventPlanner</Product>
+    <Description>EventPlanner Domain Layer - IG Solutions Powered By Ivan M. Garcia Software Engineer</Description>
+    <Copyright>IG Solutions Powered By Ivan M. Garcia Software Engineer</Copyright>
+  </PropertyGroup>
+
+</Project>

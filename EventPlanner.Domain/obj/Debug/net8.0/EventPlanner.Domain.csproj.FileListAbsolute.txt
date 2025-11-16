@@ -1,0 +1,11 @@
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\bin\Debug\net8.0\EventPlanner.Domain.deps.json
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\bin\Debug\net8.0\EventPlanner.Domain.dll
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\bin\Debug\net8.0\EventPlanner.Domain.pdb
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.AssemblyInfoInputs.cache
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.AssemblyInfo.cs
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.csproj.CoreCompileInputs.cache
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.dll
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\refint\EventPlanner.Domain.dll
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\EventPlanner.Domain.pdb
+C:\Users\elalf\CascadeProjects\EventPlanner\EventPlanner.Domain\obj\Debug\net8.0\ref\EventPlanner.Domain.dll

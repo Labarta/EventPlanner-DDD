@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EventPlanner.Application\EventPlanner.Application.csproj" />
+    <ProjectReference Include="..\EventPlanner.Domain\EventPlanner.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.10" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Company>IG Solutions</Company>
+    <Authors>Ivan M. Garcia</Authors>
+    <Product>EventPlanner</Product>
+    <Description>EventPlanner Infrastructure Layer - IG Solutions Powered By Ivan M. Garcia Software Engineer</Description>
+    <Copyright>IG Solutions Powered By Ivan M. Garcia Software Engineer</Copyright>
+  </PropertyGroup>
+
+</Project>
